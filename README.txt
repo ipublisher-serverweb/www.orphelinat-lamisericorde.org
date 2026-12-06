@@ -1,11 +1,14 @@
-# Orphelinat La Miséricorde - Site Web - Version Interview S.O.S
+# Orphelinat La Miséricorde - Site Web - Version Papillon Intelect
 
 Site responsive 100% HTML + JavaScript.
 
 ## Fichiers
 - index.html : tout le site (Accueil avec section Interview, Notre Mission, Nos Besoins, Les Enfants, Galerie, Faire un Don, Bénévolat, Contact)
-- images/ : logo, affiche de Noël, photos enfants, photos galerie
+- images/ : logo, papillon_intelect_cutout.png, affiche de Noël, photos enfants, photos galerie
 - videos/ : vidéos de la Galerie (si présentes)
+
+## Footer
+Développé par [papillon] Intelect Inc en jaune - seul "Intelect Inc" est cliquable vers Facebook.
 
 ## Section Interview S.O.S
 Sur l'Accueil, section "Interview - S.O.S" juste après le Hero, et entrée "Interview - S.O.S" en première position de la Galerie, filtre "Interview".
